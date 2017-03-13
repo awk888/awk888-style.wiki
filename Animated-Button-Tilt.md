@@ -9,4 +9,4 @@ When you first add the button to your site, the code should look like this: `<bu
       font-family: 'Pacifico', Helvetica, Arial, sans-serif;
    }
 ```
-You might want to add more things like `background-shadow` or `text-shadow`, but try not to go with an offset of more than `5px`. 
+You might want to add more things like `background-shadow` or `text-shadow`, but try not to go with an offset of more than `5px`. Also when moving the button to get in to place the best way to do so is using: `margin-top: your-number` and `margin-left: your-number`, but if you want to use _right_ or _bottom_ margin please do so.
